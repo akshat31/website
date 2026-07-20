@@ -1,7 +1,7 @@
 const websites = [
   {
     title: "HAES BASIC",
-    description: "Modern Landing Page",
+    description: "HAES DEMO FOR BASIC",
     icon: "🌐",
     url: "https://www.akshatsoni.tech/haes-01/"
   },
