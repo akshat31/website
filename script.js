@@ -12,10 +12,10 @@ const websites = [
     url: "https://www.akshatsoni.tech/haes-02/"
   },
   {
-    title: "Project Three",
-    description: "E-Commerce Store",
+    title: "HAES BEGINNER",
+    description: "HAES DEMO FOR BEGINNER",
     icon: "🛒",
-    url: "https://example.com"
+    url: "https://www.akshatsoni.tech/haes-03/"
   },
   {
     title: "Project Four",
