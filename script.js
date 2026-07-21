@@ -6,10 +6,10 @@ const websites = [
     url: "https://www.akshatsoni.tech/haes-01/"
   },
   {
-    title: "Project Two",
-    description: "Portfolio Website",
+    title: "HAES BASIC 2",
+    description: "NEW DEMO FOR BASIC",
     icon: "💼",
-    url: "https://example.com"
+    url: "https://www.akshatsoni.tech/haes-02/"
   },
   {
     title: "Project Three",
@@ -42,15 +42,11 @@ const grid = document.getElementById("grid");
 function renderCards(data) {
   grid.innerHTML = "";
 
-  data.forEach(site => {
+  data.forEach((site, idx) => {
     grid.innerHTML += `
       <a class="card" href="${site.url}" target="_blank">
-        <div class="icon">${site.icon}</div>
-
         <h3>${site.title}</h3>
-
         <p>${site.description}</p>
-
         <span class="visit">
           Visit →
         </span>
