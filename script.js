@@ -19,15 +19,15 @@ const websites = [
   },
   {
     title: "Project Four",
-    description: "Dashboard UI",
+    description: "HAES DEMO FOR MODERN",
     icon: "📊",
-    url: "https://example.com"
+    url: "https://www.akshatsoni.tech/haes-04/"
   },
   {
     title: "Project Five",
-    description: "AI Application",
+    description: "HAES DEMO NEW FOR MODERN",
     icon: "🤖",
-    url: "https://example.com"
+    url: "https://www.akshatsoni.tech/haes-05/"
   },
   {
     title: "Project Six",
