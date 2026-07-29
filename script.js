@@ -31,7 +31,7 @@ const websites = [
   },
   {
     title: "HAES DEMO FOR NEW MODERN 2",
-    description: "Mobile App",
+    description: "HAES DEMO FOR NEW MODERN 2",
     icon: "📱",
     url: "https://www.akshatsoni.tech/haes-06/"
   }
@@ -46,7 +46,7 @@ function renderCards(data) {
     grid.innerHTML += `
       <a class="card" href="${site.url}" target="_blank">
         <h3>${site.title}</h3>
-        <p>${site.description}</p>
+        // <p>${site.description}</p>
         <span class="visit">
           Visit →
         </span>
