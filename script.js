@@ -18,22 +18,22 @@ const websites = [
     url: "https://www.akshatsoni.tech/haes-03/"
   },
   {
-    title: "Project Four",
+    title: "HAES DEMO FOR MODERN",
     description: "HAES DEMO FOR MODERN",
     icon: "📊",
     url: "https://www.akshatsoni.tech/haes-04/"
   },
   {
-    title: "Project Five",
+    title: "HAES DEMO NEW FOR MODERN",
     description: "HAES DEMO NEW FOR MODERN",
     icon: "🤖",
     url: "https://www.akshatsoni.tech/haes-05/"
   },
   {
-    title: "Project Six",
+    title: "HAES DEMO FOR NEW MODERN 2",
     description: "Mobile App",
     icon: "📱",
-    url: "https://example.com"
+    url: "https://www.akshatsoni.tech/haes-06/"
   }
 ];
 
