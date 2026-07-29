@@ -46,7 +46,6 @@ function renderCards(data) {
     grid.innerHTML += `
       <a class="card" href="${site.url}" target="_blank">
         <h3>${site.title}</h3>
-        // <p>${site.description}</p>
         <span class="visit">
           Visit →
         </span>
